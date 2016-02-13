@@ -13,28 +13,28 @@ If you have any doubt about you can follow theese steps, assuming we would use w
 1. open iis manager
 1.  On "Web site" node on the left, click with right click and choose "add new web site"
 1.  Choose your binding  and map it to folder C:\Inetpub\Wwwroot\wlog.com as shown in picture below
-[image:create new site.png]
+![Create new site in iis to register log server](http://download-codeplex.sec.s-msft.com/Download?ProjectName=wlog&DownloadId=1537060)
 
 ## Extract zip file
 
 Extract zip content of release file into choosen folder and open web.config.  Afert that you have to set permission to files. 
 
 Required permission are:
-[image:permission_on site.png]
+![Required permission for log folder](http://download-codeplex.sec.s-msft.com/Download?ProjectName=wlog&DownloadId=1537058)
 
 but for log folder we also need write permission:
-[image:log_allow_write.png]
+![log folder we also need write permission](http://download-codeplex.sec.s-msft.com/Download?ProjectName=wlog&DownloadId=1537057)
 
 Settings in pictures assume that you are running web site with default application pool identity. Keep in mind this can affect database settings if you are planning to connect with SQL SERVER in integrated mode, because in this case application pool user must have permission also in db.
 
 ## Change configuration settings
 
 ###Database Settings
-Edit "hibernate-configuration" section accordling to this document [url:this document|http://nhibernate.info/doc/nhibernate-reference/session-configuration.html]. 
+Edit "hibernate-configuration" section accordling to this document [this document](http://nhibernate.info/doc/nhibernate-reference/session-configuration.html). 
 At least you have to change connection string using you database connection strings syntax and choose right driver \ dialect.
 
 ###Log Path
-Check for NLog section in web.config. You can change log settings accordling to NLog documentation you can find [url:here|https://github.com/nlog/NLog/wiki/Configuration-file]. 
+Check for NLog section in web.config. You can change log settings accordling to NLog documentation you can find [here](https://github.com/nlog/NLog/wiki/Configuration-file]. 
 
 ###Application tuning
 there aren't configuration section to tune \customiza application, for any question or request contact us
@@ -43,5 +43,5 @@ there aren't configuration section to tune \customiza application, for any quest
 !! Start application
 Installation is performed at firt access so you just need to browse it. Default user credentials are:
 
-*username:*admin
-*passoword:*12345678
+* **username:**admin
+* **passoword:**12345678
