@@ -36,7 +36,7 @@ Edit "hibernate-configuration" section accordling to this document [this documen
 At least you have to change connection string using you database connection strings syntax and choose right driver \ dialect.
 
 ###Log Path
-Check for NLog section in web.config. You can change log settings accordling to NLog documentation you can find [on official site](https://github.com/nlog/NLog/wiki/Configuration-file]. 
+Check for NLog section in web.config. You can change log settings accordling to NLog documentation you can find [on official site](https://github.com/nlog/NLog/wiki/Configuration-file). 
 
 ###Application tuning
 there aren't configuration section to tune \customiza application, for any question or request contact us
