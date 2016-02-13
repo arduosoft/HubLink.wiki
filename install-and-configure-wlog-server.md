@@ -20,9 +20,11 @@ If you have any doubt about you can follow theese steps, assuming we would use w
 Extract zip content of release file into choosen folder and open web.config.  Afert that you have to set permission to files. 
 
 Required permission are:
+
 ![Required permission for log folder](http://download-codeplex.sec.s-msft.com/Download?ProjectName=wlog&DownloadId=1537058)
 
 but for log folder we also need write permission:
+
 ![log folder we also need write permission](http://download-codeplex.sec.s-msft.com/Download?ProjectName=wlog&DownloadId=1537057)
 
 Settings in pictures assume that you are running web site with default application pool identity. Keep in mind this can affect database settings if you are planning to connect with SQL SERVER in integrated mode, because in this case application pool user must have permission also in db.
