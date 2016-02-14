@@ -3,7 +3,7 @@
 Download Wlog client library and include it in your poject as reference. This library uses "Newtonsoft Json.Net" library and NLog, so if your project dont use yet you'll have to add.
 
 After that you have to change configuration settings as below:
-<pre><code class='xml'>
+```xml
 <nlog xmlns="http://www.nlog-project.org/schemas/NLog.xsd" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" throwExceptions="true" >
     <extensions>
       <add assembly="NLog.WebLog"/>
@@ -23,7 +23,7 @@ After that you have to change configuration settings as below:
       <logger name="wlog.loggerWithBuffer" minlevel="Info" writeTo="wlog.loggerWithBuffer"  />      
     </rules>
   </nlog>
-</code></pre>
+```
 Note that in this example we use only our target; it is useful to log also in a local file appender to avoid to lost logs in case of network issues.
 
 ## Param in target:
