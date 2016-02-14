@@ -1,4 +1,4 @@
-# Integrate wlog in your application using log4net
+
 
 We are not prividing a library to integrate with log4net, please se istruction [Integrate wlog in your application with custom access]
 
