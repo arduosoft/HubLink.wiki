@@ -2,6 +2,7 @@ Welcome to the wlog wiki!
 
 
 ## Documentation
+You can find here some documtation about this project and its usage. Documentation is always in progress so don't worry to open a issue to ask or report something.
 
 ## Server side:
 
