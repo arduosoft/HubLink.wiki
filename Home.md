@@ -1,4 +1,4 @@
-Welcome to the wlog wiki!
+Welcome to the wlog wiki!!
 
 
 ## Documentation
