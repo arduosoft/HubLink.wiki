@@ -29,7 +29,7 @@ You have to add the following to the config file of your application:
 ```
 **BufferedWebAppender**
 
-This appender sends buffers log entries to Wlog; the buffer size can be setted using the parameter BufferSize of the appender.
+This appender sends buffers log entries to Wlog; the buffer size can be setted using the parameter _BufferSize_ of the appender.
 You have to add the following to the config file of your application:
 ```xml
     <logger name="BufferedWebAppenderLogger">
