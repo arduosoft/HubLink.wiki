@@ -1,6 +1,10 @@
 # Integrate wlog in your application using Nlog
 
-Download Wlog client library and include it in your poject as reference. This library uses "Newtonsoft Json.Net" library and NLog, so if your project dont use yet you'll have to add.
+Download Wlog client libraries and include it in your poject as reference. 
+You'll need to download the following:
+* Wlog.Clients
+* Wlog.Clients.NLog
+These libraries uses "Newtonsoft Json.Net" library and NLog, so if your project dont use yet you'll have to add them.
 
 After that you have to change configuration settings as below:
 ```xml
