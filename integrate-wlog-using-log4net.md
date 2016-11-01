@@ -47,7 +47,7 @@ You have to add the following to the config file of your application:
     </appender>
 ```
 
-Logging levels and appender's name has been choosen only as an example.
+Logging levels and logger's name has been choosen only as an example.
 
 Note that in this example we use only our target; it is useful to log also in a local file appender to avoid to lost logs in case of network issues.
 You have to add the following appender to the config file:
