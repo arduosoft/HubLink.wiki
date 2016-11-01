@@ -11,7 +11,7 @@ After that you have to change configuration settings as below:
 ```xml
 <nlog xmlns="http://www.nlog-project.org/schemas/NLog.xsd" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" throwExceptions="true" >
     <extensions>
-      <add assembly="NLog.WebLog"/>
+      <add assembly="NLog.Wlog.Clients"/>
     </extensions>
     <targets>     
       <target xsi:type="BufferingWrapper"
