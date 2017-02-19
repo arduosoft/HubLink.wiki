@@ -19,18 +19,23 @@ After log file was found (in windows is located in <program files>\nxlog\conf\nx
 
 ### 1. enable json log format
 Uncomment or add following statement that enable module xm_json, used to convert collected variables into log.
-`<Extension json>
+```xml
+<Extension json>
 Module xm_json
-</Extension>`
+</Extension>
+```
 
 ### 2. Add input parsing
 Suppose your log,  locate in C:\Temp\test_log.txt, is in format
 
-`2017-10-12 12:13:14.444 [hostname] [123] [1236] [ERROR] [Syste.Web.ClassName] Message to log is here`
+```
+2017-10-12 12:13:14.444 [hostname] [123] [1236] [ERROR] [Syste.Web.ClassName] Message to log is here
+```
 
 You need to add an input like this:
 
-`<Input test_log>
+```xml
+<Input test_log>
 Module im_file
 File 'C:\Temp\test_log.txt'
 SavePos TRUE
@@ -58,28 +63,33 @@ Exec $Level=$level;
 Exec $ApplicationKey='8446E067-2EFA-43E8-B26B-327D129B3E09';
 Exec  	to_json();
 Exec $raw_event='['+$raw_event+']';
-</Input>` 
+</Input>
+```
 
 Please change your path and application key before use it. You can adapt regular expression according with your log format.
 
 ### 3. Add output format
 This section tell to nxlog where output incoming logs. This must be simply a post to wlog rest api.
 
-`<Output out>
+```xml
+<Output out>
 Module	om_http
 URL	http://localhost:55044/api/Log
 HTTPSAllowUntrusted	TRUE			 
 ContentType text/json
-</Output>`
+</Output>
+```
 
 Please change URL parameter to your endpoint.
 
 ### 4. Route input logs to output
 This step is needet to connect input to output, and it is quite simple to understand:
 
-`<Route test_log>
+```
+<Route test_log>
 Path	test_log => out
-</Route>`
+</Route>
+```
 
 Multiple input log can be sent to same output, just separate input names with commas.
 
