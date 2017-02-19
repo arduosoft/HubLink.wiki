@@ -32,4 +32,4 @@ It is easy to implement a Monolog logger,just follow this [guide](https://github
 
 
 ### Java
-Logging in java is quite easy using log4j framework. We are planing to implement an appender for it, but rightnow there isn't something ready. You can 
+Logging in java is quite easy using log4j framework. We are planing to implement an appender for it, but rightnow there isn't something ready. You can write your own appender simply by following this [tutorial](http://www.wideskills.com/log4j-tutorial/10-custom-appender-and-layout-in-log4j)
