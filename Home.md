@@ -6,7 +6,8 @@ You can find here some documtation about this project and its usage. Documentati
 
 ## Server side:
 
- * [[Install and configure your wlog server|install-and-configure-wlog-server]]
+ * [[Install and configure your wlog server (windows)|install-and-configure-wlog-server]]
+ * [[Install and configure your wlog server (Linux)|install-and-configure-wlog-server]]
 
 ## Client Side:
 
