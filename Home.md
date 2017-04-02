@@ -17,9 +17,12 @@ Installing an agent that monitor some log file you do not need to change anythin
    * [[Agent integration using nxlog|wlog-nxlog-integration-using-agent]]
 
 ### .Net
+All .Net solution  are covered by [HubLink.Net](https://github.com/arduosoft/HubLink.Net)  project.
 
- * [[Integrate wlog in your application using Nlog|integrate-wlog-using-nlog]]
- * [[Integrate wlog in your application using log4net|integrate-wlog-using-log4net]]
+ * [Integrate wlog in your application using Nlog](https://github.com/arduosoft/HubLink.Net/wiki/integrate-wlog-using-nlog)
+ * [Integrate wlog in your application using log4net](https://github.com/arduosoft/HubLink.Net/wiki/integrate-wlog-using-log4net)
+
+### Agent Based Solutions
  * [[Integrate wlog in your application with custom access|integrate-wlog-with-custom-access]]
 
 ### PHP
