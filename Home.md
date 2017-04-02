@@ -1,4 +1,4 @@
-Welcome to the wlog wiki!
+Welcome to the HubLink wiki!
 
 
 ## Documentation
@@ -6,8 +6,8 @@ You can find here some documtation about this project and its usage. Documentati
 
 ## Server side:
 
- * [[Install and configure your wlog server (windows)|install-and-configure-wlog-server]]
- * [[Install and configure your wlog server (Linux)|install-and-configure-wlog-linux]]
+ * [[Install and configure your HubLink server (windows)|install-and-configure-wlog-server]]
+ * [[Install and configure your HubLink server (Linux)|install-and-configure-wlog-linux]]
 
 ## Client Side:
 
@@ -19,17 +19,17 @@ Installing an agent that monitor some log file you do not need to change anythin
 ### .Net
 All .Net solution  are covered by [HubLink.Net](https://github.com/arduosoft/HubLink.Net)  project.
 
- * [Integrate wlog in your application using Nlog](https://github.com/arduosoft/HubLink.Net/wiki/integrate-wlog-using-nlog)
- * [Integrate wlog in your application using log4net](https://github.com/arduosoft/HubLink.Net/wiki/integrate-wlog-using-log4net)
+ * [Integrate HubLink in your application using Nlog](https://github.com/arduosoft/HubLink.Net/wiki/integrate-wlog-using-nlog)
+ * [Integrate HubLink in your application using log4net](https://github.com/arduosoft/HubLink.Net/wiki/integrate-wlog-using-log4net)
 
 ### Agent Based Solutions
- * [[Integrate wlog in your application with custom access|integrate-wlog-with-custom-access]]
+ * [[Integrate HubLink in your application with custom access|integrate-wlog-with-custom-access]]
 
 ### PHP
 There isn't any logger for PHP, yet. We are planning to implement following appenders:
 
   * Monolog appender
-  * [Wordpress plugin to log into wlog](https://github.com/arduosoft/wlog.wordpress) 
+  * [Wordpress plugin to log into HubLink](https://github.com/arduosoft/wlog.wordpress) 
   * Drupal log integration
 
 It is easy to implement a Monolog logger,just follow this [guide](https://github.com/Seldaek/monolog/blob/master/doc/04-extending.md). If you need to implement it please add an issues, we will support you to develop the appender.
