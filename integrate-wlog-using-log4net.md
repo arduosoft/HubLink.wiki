@@ -1,1 +1,1 @@
-Resource moved to: [https://github.com/arduosoft/HubLink.Net/wiki/integrate-wlog-using-nlog](https://github.com/arduosoft/HubLink.Net/wiki/integrate-wlog-using-nlog)
+Resource moved to: [https://github.com/arduosoft/HubLink.Net/wiki/integrate-wlog-using-log4net](https://github.com/arduosoft/HubLink.Net/wiki/integrate-wlog-using-log4net)
