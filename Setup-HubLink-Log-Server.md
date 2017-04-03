@@ -1,5 +1,19 @@
+## Prerequisites
+Before starting the HubLink installation you need:
+
+1. One application server configured
+2. Write permission in App_Data folder
+3. One database created
+
+*Note:* For all databases that need third party connector you have to download it separately.
+
 ## Install on SQL Server
+
+
 ## Install on MYSQL
+
+An example of connection string:
+> Server=myServerAddress;Database=myDataBase;Uid=myUsername;Pwd=myPassword;
 
 ##Install on other db (supported by NHibernate)
 
