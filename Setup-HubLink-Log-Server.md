@@ -11,6 +11,13 @@ Before starting the HubLink installation you need:
 
 
 ## Install on MYSQL
+Basically it is the same process of SQL Serve, but we need to:
+
+> Copy MySQL.Data.dl to Ext folder into HubLink root
+
+After this step HubLink will be able to manage MySql databases. If site is running, restart it.
+
+From this point you can proceed selecting driver "MySQL" and dialect according with your DB version.
 
 An example of connection string:
 > Server=myServerAddress;Database=myDataBase;Uid=myUsername;Pwd=myPassword;
