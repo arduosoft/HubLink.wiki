@@ -7,6 +7,8 @@ Before starting the HubLink installation you need:
 
 *Note:* For all databases that need third party connector you have to download it separately.
 
+You can find info about connections strings (all dbs) [HERE](https://www.connectionstrings.com/)
+
 ## Install on SQL Server
 Just select right driver and dialect using drop downs. Finally select you connection string.
 
