@@ -6,8 +6,14 @@ You can find here some documtation about this project and its usage. Documentati
 
 ## Server side:
 
- * [[Install and configure your HubLink server (windows)|install-and-configure-wlog-server]]
- * [[Install and configure your HubLink server (Linux)|install-and-configure-wlog-linux]]
+First step is to setup the environment.This can be done in windows or linux enviroment as well.
+ 
+ * [[ Configure your HubLink server (windows)|install-and-configure-wlog-server]]
+ * [[ Configure your HubLink server (Linux)|install-and-configure-wlog-linux]]
+
+Second step is to configure application 
+
+ * [[Install HubLink server (multiple database supported)| Setup-HubLink-Log-Server]]
 
 ## Client Side:
 
