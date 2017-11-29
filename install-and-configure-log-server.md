@@ -1,4 +1,3 @@
-# Install and configure your wlog server
 Instal wlog is very simple, just follow instructions below:
 
 ## Create a new database:
